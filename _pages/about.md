@@ -30,7 +30,7 @@ At work, I model electronic markets, from stochastic processes to order book dat
 
 My mathematical research is on **cluster algebras** and **discrete Painlevé equations**: integrable systems, their symmetries, and the combinatorics behind them.
 
-Side project: [exact WKB](https://dim-air.github.io/wkb-stokes-graphs/), a Claude skill that draws Stokes graphs and Boutroux gray lines. The page has an interactive gray-line map and the skill to download.
+Side project: [exact WKB](https://dim-air.github.io/wkb-stokes-graphs/), a Claude skill that draws Stokes graphs and gray lines, where Boutroux curves degenerate. The page has an interactive gray-line map and the skill to download.
 
 Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
 
