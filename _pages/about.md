@@ -26,8 +26,8 @@ latest_posts:
 
 I am a quantitative researcher by profession and a mathematician at heart.
 
-My mathematical research is on **cluster algebras** and **discrete Painlevé equations**: integrable systems, their symmetries, and the combinatorics behind them.
-
 At work, I model electronic markets, from stochastic processes to order book data.
+
+My mathematical research is on **cluster algebras** and **discrete Painlevé equations**: integrable systems, their symmetries, and the combinatorics behind them.
 
 Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
