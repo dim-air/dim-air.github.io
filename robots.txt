@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dim-air.github.io/sitemap.xml
