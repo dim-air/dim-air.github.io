@@ -11,11 +11,4 @@ I got used to dancing during my PhD, in the great company of [Officina della Sal
 
 <img src="{{ '/assets/img/dance/phd-in-dance-mockup-red.jpg' | relative_url }}" alt="Black T-shirt, front and back: 'My Ph.D. is in... Dance!' and a circle of sixteen dots with five red beats" style="width: 100%; max-width: 720px; display: block; margin: 1.5rem auto 0;">
 
-<div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1.5rem;">
-  <div style="background: #111; padding: 1.5rem; border-radius: 8px; flex: 1 1 300px; max-width: 420px;">
-    <img src="{{ '/assets/img/dance/phd-in-dance-front.png' | relative_url }}" alt="Front print: My Ph.D. is in... Dance!" style="width: 100%;">
-  </div>
-  <div style="background: #111; padding: 1.5rem; border-radius: 8px; flex: 1 1 300px; max-width: 420px;">
-    <img src="{{ '/assets/img/dance/phd-in-dance-back.png' | relative_url }}" alt="Back print: son clave on a sixteen-step circle" style="width: 100%;">
-  </div>
-</div>
+I would be glad to collaborate on mathematical design. If you have an idea, get in touch.
