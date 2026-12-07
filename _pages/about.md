@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: Stochastic by day, integrable by night.
+subtitle: >-
+  Stochastic by <span class="theme-word" data-theme-set="light" role="button" tabindex="0" aria-label="day, switch to light theme">day</span>, integrable by <span class="theme-word" data-theme-set="dark" role="button" tabindex="0" aria-label="night, switch to dark theme">night</span>.
 
 profile:
   align: right
@@ -65,3 +66,19 @@ Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano a
     display: block !important;
   }
 </style>
+
+<style>
+  .theme-word { cursor: pointer; border-radius: 3px; transition: background-color 0.3s; }
+  .theme-word:hover, .theme-word:focus-visible { background-color: rgba(127, 127, 127, 0.12); outline: none; }
+</style>
+<script>
+  document.querySelectorAll(".theme-word").forEach(function (el) {
+    var set = function () {
+      if (typeof setThemeSetting === "function") setThemeSetting(el.dataset.themeSet);
+    };
+    el.addEventListener("click", set);
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); set(); }
+    });
+  });
+</script>
