@@ -6,8 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Dmitrii
 middle_name:
 last_name: Rachenkov
-contact_note: >
-  The easiest way to reach me is via GitHub.
+contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Quantitative researcher and mathematician working on cluster algebras and discrete Painlevé equations.
 footer_text: >
@@ -35,7 +34,8 @@ repo_theme_dark: dark # https://github.com/stats-organization/github-stats-exten
 # `user@host` and no `mailto:` for harvesters to scrape, and clicking one copies
 # it to the clipboard instead of opening a mail client.
 # See "Protecting email addresses from scrapers" in docs/CUSTOMIZE.md.
-protect_email: false
+protect_email: true
+contact_email: dmitrii@rachenkov.com # shown via al_email_protect_link (about and dance pages)
 
 # Off by default: the free public github-profile-trophy instance is disabled
 # (its Vercel deployment answers HTTP 402 / DEPLOYMENT_DISABLED), so every trophy

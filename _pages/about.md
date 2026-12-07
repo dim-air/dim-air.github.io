@@ -34,6 +34,8 @@ Side project: [exact WKB](https://dim-air.github.io/wkb-stokes-graphs/), a Claud
 
 Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
 
+Email: {% al_email_protect_link site.contact_email %}
+
 <a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
   <img class="wkb-fab-light" src="{{ '/assets/img/wkb/stokes-icon-light.svg' | relative_url }}" alt="" width="56" height="56">
   <img class="wkb-fab-dark" src="{{ '/assets/img/wkb/stokes-icon-dark.svg' | relative_url }}" alt="" width="56" height="56">
