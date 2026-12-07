@@ -28,4 +28,4 @@ I am a quantitative researcher by profession and a mathematician at heart.
 
 My mathematical research is on **cluster algebras** and **discrete Painlevé equations**: integrable systems, their symmetries, and the combinatorics behind them.
 
-Away from the desk, I dance and make music.
+Away from the desk, I dance and explore rhythm.
