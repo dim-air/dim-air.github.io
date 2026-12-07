@@ -33,3 +33,39 @@ My mathematical research is on **cluster algebras** and **discrete Painlevé equ
 Side project: [exact WKB](https://dim-air.github.io/wkb-stokes-graphs/), a Claude skill that draws Stokes graphs and Boutroux gray lines. The page has an interactive gray-line map and the skill to download.
 
 Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
+
+<a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
+  <img class="wkb-fab-light" src="{{ '/assets/img/wkb/stokes-icon-light.svg' | relative_url }}" alt="" width="56" height="56">
+  <img class="wkb-fab-dark" src="{{ '/assets/img/wkb/stokes-icon-dark.svg' | relative_url }}" alt="" width="56" height="56">
+</a>
+
+<style>
+  .wkb-fab {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 4.5rem; /* clears the fixed footer (35px desktop, 53px mobile) */
+    z-index: 1031;
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .wkb-fab:hover,
+  .wkb-fab:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  }
+  .wkb-fab img {
+    display: block;
+    width: 56px;
+    height: 56px;
+  }
+  .wkb-fab-dark,
+  html[data-theme="dark"] .wkb-fab-light {
+    display: none !important;
+  }
+  html[data-theme="dark"] .wkb-fab-dark {
+    display: block !important;
+  }
+</style>
