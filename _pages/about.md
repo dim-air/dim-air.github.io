@@ -24,13 +24,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a quantitative researcher by profession and a mathematician at heart.
+By day I am a quantitative researcher, modelling electronic markets from stochastic models to order-book microstructure.
 
-At work, I model electronic markets, from stochastic processes to order book data.
+By night I am a mathematician. My PhD and research are on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/), different faces of integrability.
 
-My mathematical research is on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/): integrable systems, their symmetries, and the combinatorics behind them.
-
-Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
+Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano and football, and keep counting rhythms.
 
 <a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
   <img class="wkb-fab-light" src="{{ '/assets/img/wkb/stokes-icon-light.svg' | relative_url }}" alt="" width="56" height="56">
