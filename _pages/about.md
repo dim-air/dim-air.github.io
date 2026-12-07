@@ -28,13 +28,9 @@ I am a quantitative researcher by profession and a mathematician at heart.
 
 At work, I model electronic markets, from stochastic processes to order book data.
 
-My mathematical research is on **cluster algebras** and **discrete Painlevé equations**: integrable systems, their symmetries, and the combinatorics behind them.
-
-Side project: [exact WKB](https://dim-air.github.io/wkb-stokes-graphs/), a Claude skill that draws Stokes graphs and gray lines, where Boutroux curves degenerate. The page has an interactive gray-line map and the skill to download.
+My mathematical research is on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/): integrable systems, their symmetries, and the combinatorics behind them.
 
 Away from the desk, I [dance]({{ "/dance/" | relative_url }}) and explore rhythm.
-
-Email: {% al_email_protect_link site.contact_email %}
 
 <a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
   <img class="wkb-fab-light" src="{{ '/assets/img/wkb/stokes-icon-light.svg' | relative_url }}" alt="" width="56" height="56">
