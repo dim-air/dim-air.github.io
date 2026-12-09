@@ -29,7 +29,7 @@ By day I am a quantitative researcher, modelling electronic markets from stochas
 
 By night I am a mathematician. My PhD and research are on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/), different faces of integrability.
 
-Since 2019 I have also been tutoring [mathematics](https://profi.ru/profile/RachenkovDE), from calculus to probability theory.
+Since 2019 I have also been [tutoring](https://profi.ru/profile/RachenkovDE) mathematics, from calculus to probability theory.
 
 Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano and football, and keep counting rhythms.
 
