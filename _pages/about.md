@@ -29,6 +29,8 @@ By day I am a quantitative researcher, modelling electronic markets from stochas
 
 By night I am a mathematician. My PhD and research are on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/), different faces of integrability.
 
+Since 2019 I have also been tutoring [mathematics](https://profi.ru/profile/RachenkovDE), from calculus to probability theory.
+
 Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano and football, and keep counting rhythms.
 
 <a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
