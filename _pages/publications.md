@@ -7,6 +7,8 @@ nav: true
 nav_order: 2
 ---
 
+{% include lang-switch.liquid %}
+
 <!-- _pages/publications.md -->
 
 <!-- Bibsearch Feature -->

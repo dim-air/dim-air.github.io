@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >-
-  Stochastic by <span class="theme-word" data-theme-set="light" role="button" tabindex="0" aria-label="day, switch to light theme">day</span>, integrable by <span class="theme-word" data-theme-set="dark" role="button" tabindex="0" aria-label="night, switch to dark theme">night</span>.
+  <span data-lang="en">Stochastic by <span class="theme-word" data-theme-set="light" role="button" tabindex="0" aria-label="day, switch to light theme">day</span>, integrable by <span class="theme-word" data-theme-set="dark" role="button" tabindex="0" aria-label="night, switch to dark theme">night</span>.</span><span data-lang="ru">Стохастичен <span class="theme-word" data-theme-set="light" role="button" tabindex="0" aria-label="днём, светлая тема">днём</span>, интегрируем <span class="theme-word" data-theme-set="dark" role="button" tabindex="0" aria-label="ночью, тёмная тема">ночью</span>.</span>
 
 profile:
   align: right
@@ -25,6 +25,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+{% include lang-switch.liquid %}
+
+<div data-lang="en" markdown="1">
+
 By day I am a quantitative researcher, modelling electronic markets from stochastic models to order-book microstructure.
 
 By night I am a mathematician. My PhD and research are on **cluster algebras**, **discrete Painlevé equations** and [**exact WKB analysis**](https://dim-air.github.io/wkb-stokes-graphs/), different faces of integrability.
@@ -32,6 +36,19 @@ By night I am a mathematician. My PhD and research are on **cluster algebras**, 
 Since 2017 I have also been [tutoring](https://profi.ru/profile/RachenkovDE) mathematics, from calculus to probability theory.
 
 Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano and football, and keep counting rhythms.
+
+</div>
+<div data-lang="ru" markdown="1">
+
+Днём я работаю квантом: моделирую электронные рынки, от стохастических моделей до микроструктуры книги заявок.
+
+Ночью я математик. Моя диссертация и исследования посвящены **кластерным алгебрам**, **дискретным уравнениям Пенлеве** и [**точному ВКБ-анализу**](https://dim-air.github.io/wkb-stokes-graphs/), разным граням интегрируемости.
+
+С 2017 года я также [преподаю](https://profi.ru/profile/RachenkovDE) математику, от матанализа до теории вероятностей.
+
+Вне работы я [танцую]({{ "/dance/" | relative_url }}) сальсу, играю на фортепиано и в футбол и продолжаю считать ритмы.
+
+</div>
 
 <a class="wkb-fab" href="https://dim-air.github.io/wkb-stokes-graphs/" title="Exact WKB: Stokes graphs and gray-line map" aria-label="Exact WKB: Stokes graphs and gray-line map">
   <img class="wkb-fab-light" src="{{ '/assets/img/wkb/stokes-icon-light.svg' | relative_url }}" alt="" width="56" height="56">
