@@ -37,7 +37,7 @@ Since 2017 I have also been [tutoring](https://profi.ru/profile/RachenkovDE) mat
 
 Away from the desk I [dance]({{ "/dance/" | relative_url }}) salsa, play piano and football, and keep counting rhythms.
 
-I also wrote Danceteka, an Android [app]({{ "/danceteka/privacy/" | relative_url }}) for reviewing dance figures from your own videos.
+I also wrote [Danceteka]({{ "/danceteka/privacy/" | relative_url }}), a mobile app for reviewing dance figures from your own videos.
 
 </div>
 <div data-lang="ru" markdown="1">
@@ -50,7 +50,7 @@ I also wrote Danceteka, an Android [app]({{ "/danceteka/privacy/" | relative_url
 
 Вне работы я [танцую]({{ "/dance/" | relative_url }}) сальсу, играю на фортепиано и в футбол и продолжаю считать ритмы.
 
-Ещё я написал Danceteka, Android-[приложение]({{ "/danceteka/privacy/" | relative_url }}) для повторения танцевальных фигур по своим видео.
+Ещё я написал [Danceteka]({{ "/danceteka/privacy/" | relative_url }}), мобильное приложение для повторения танцевальных фигур по своим видео.
 
 </div>
 
